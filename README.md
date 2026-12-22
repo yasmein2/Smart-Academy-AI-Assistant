@@ -7,6 +7,8 @@ An intelligent, domain-restricted customer support assistant built with **Python
 - **Zero-Hallucination Guardrails:** Strict prompt engineering ensures the model relies exclusively on the provided knowledge base and escalates unknown queries to human support.
 - **Cost & Latency Optimization (Caching):** Implements an in-memory caching mechanism that serves repeated inquiries instantaneously with zero API token consumption.
 - **Interactive Web UI:** Built with `Gradio` for seamless user interaction and secure API key handling.
+- • Defensive Input Validation & Privacy: Automatically detects scanned/image-only PDFs to prevent hallucinations and enforces strict data minimization without storing user API keys.
+
 
 ## 🛠️ Tech Stack
 - **Language:** Python 3

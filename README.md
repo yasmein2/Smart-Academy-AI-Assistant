@@ -1,30 +1,31 @@
-# Smart-Academy-AI-Assistant
-# 🎓 Smart Academy AI Assistant (RAG-Lite & Cost-Optimized)
+# 🎓 Smart Academy AI Assistant (Cost-Optimized RAG)
 
-An intelligent, domain-restricted customer support assistant built with **Python**, **Google Gemini API**, and **Gradio**. Designed to answer student and parent inquiries accurately based *only* on official academy data while minimizing API costs through response caching.
+A domain-restricted support assistant built with **Python**, **Google Gemini**, and **Gradio** [0.1.2]. It resolves student and parent questions using official academy records while cutting token expenses via local caching [0.1.2].
 
-## 🚀 Key Engineering Features
-- **Zero-Hallucination Guardrails:** Strict prompt engineering ensures the model relies exclusively on the provided knowledge base and escalates unknown queries to human support.
-- **Cost & Latency Optimization (Caching):** Implements an in-memory caching mechanism that serves repeated inquiries instantaneously with zero API token consumption.
-- **Interactive Web UI:** Built with `Gradio` for seamless user interaction and secure API key handling.
-- • Defensive Input Validation & Privacy: Automatically detects scanned/image-only PDFs to prevent hallucinations and enforces strict data minimization without storing user API keys.
+## 🚀 Core Capabilities
 
+- **Strict Grounding:** Prompt boundaries force responses to rely solely on verified documents, forwarding unknown topics to human staff [0.1.2].
+- **Response Caching:** Stores frequent answers in memory to eliminate redundant API calls and speed up replies [0.1.2].
+- **Gradio Interface:** Provides a clean web portal for chatting and safely entering API credentials [0.1.2].
+- **Privacy & Input Checks:** Flags image-only PDFs to avoid fabricated answers and never saves user keys [0.1.2].
 
-## 🛠️ Tech Stack
-- **Language:** Python 3
-- **LLM SDK:** `google-genai` (`gemini-2.5-flash`)
-- **Frontend UI:** `Gradio`
+## 🛠 Tech Stack
 
-## ⚙️ How to Run Locally
-1. Clone the repository:
+- **Language:** Python 3 [0.1.2]
+- **AI Model:** Gemini 2.5 Flash (`google-genai`) [0.1.2]
+- **UI Framework:** Gradio [0.1.2]
+
+## ⚙ Setup & Usage
+
+1. **Clone the repository:**
    ```bash
    git clone https://github.com
-   ```
-2. Install dependencies:
-   ```bash
-   pip install -q -U gradio google-genai
-   ```
-3. Run the application:
-   ```bash
-   python app.py
-   ```
+   cd Smart-Academy-AI-Assistant
+Use code with caution.
+2. Install required packages:bash
+pip install -r requirements.txt
+Use code with caution.
+3. Launch the notebook:
+Open Smart_Academy_AI_Assistant.ipynb in Jupyter Notebook or Google Colab and run all cells sequentially.
+
+
